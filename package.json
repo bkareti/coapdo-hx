@@ -1,0 +1,23 @@
+{
+  "name": "copado-hx",
+  "version": "1.0.0",
+  "description": "Copado CLI hackathon project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bin": {
+    "copado-hx": "./bin/copado-hx.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.16.1",
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3",
+    "figlet": "^1.11.0",
+    "ora": "^9.4.0"
+  }
+}

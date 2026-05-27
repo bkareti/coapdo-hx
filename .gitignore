@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Local configuration — may contain instanceUrl, clientId, clientSecret
+.copado-hx.json
+
+# Claude Code IDE settings
+.claude/
+
+# macOS metadata
+.DS_Store
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+*.swp
+*.swo

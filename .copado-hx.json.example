@@ -1,0 +1,8 @@
+{
+  "mode": "mock",
+  "instanceUrl": "https://your-org.my.salesforce.com",
+  "clientId": "YOUR_CONNECTED_APP_CLIENT_ID",
+  "clientSecret": "YOUR_CONNECTED_APP_CLIENT_SECRET",
+  "apiBaseUrl": "",
+  "crtProjectId": "YOUR_CRT_PROJECT_ID"
+}
